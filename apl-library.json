@@ -1,20 +1,20 @@
 {
-  "name": "mohawk",
-  "package": "mohawk",
-  "version": "1.0.0",
-  "title": "مكتبة mohawk — مكتبة mohawk للغة APL للغة APL",
-  "description": "مكتبة mohawk للغة APL. كلمات عربية للغة APL تلف حزمة mohawk.",
-  "entry": "mohawk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mohawk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mohawk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mohawk"
+ "name": "mohawk",
+ "package": "mohawk",
+ "version": "1.0.0",
+ "title": "مكتبة mohawk للغة APL",
+ "description": "مكتبة mohawk للغة APL. كلمات عربية للغة APL تلف حزمة mohawk.",
+ "entry": "mohawk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mohawk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mohawk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mohawk"
 }
