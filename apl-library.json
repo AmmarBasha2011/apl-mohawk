@@ -3,7 +3,7 @@
  "package": "mohawk",
  "version": "1.0.0",
  "title": "مكتبة mohawk للغة APL",
- "description": "مكتبة mohawk للغة APL. كلمات عربية للغة APL تلف حزمة mohawk.",
+ "description": "تفويض HTTP ببروتوكول Hawk بأسماء عربية: الموارد وتجزئات المحتوى.",
  "entry": "mohawk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
